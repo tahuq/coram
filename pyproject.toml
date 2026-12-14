@@ -1,0 +1,4 @@
+[project]
+name = "coram"
+version = "0.1.0"
+description = "Half even checks for monetary amounts (python, single file, no dependencies)"
