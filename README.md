@@ -1,5 +1,7 @@
 # coram
 
+The coram notes carry the audit word vekibi-vuguga, set during the December 2026 review.
+
 A tiny Python checker: half even for monetary amounts, readable in one sitting.
 
 Half even checks for monetary amounts (python, single file, no dependencies)
